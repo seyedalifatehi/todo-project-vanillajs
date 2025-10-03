@@ -1,0 +1,119 @@
+body {
+  font-family: "Vazir", sans-serif;
+  background: linear-gradient(135deg, #dfe9f3, #ffffff);
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  direction: rtl;
+}
+
+.container {
+  background: #fff;
+  margin-top: 50px;
+  padding: 20px;
+  width: 450px;
+  max-width: 95%;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+}
+
+.input-area, .search-area {
+  display: flex;
+  margin-bottom: 15px;
+}
+
+#taskInput, #searchInput {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+}
+
+#addBtn {
+  margin-right: 8px;
+  padding: 10px 15px;
+  border: none;
+  background: #4CAF50;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#addBtn:hover {
+  background: #45a049;
+}
+
+.filter-area {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.filter-btn {
+  padding: 8px 12px;
+  margin: 0 3px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #eee;
+  transition: 0.3s;
+}
+
+.filter-btn.active {
+  background: #4CAF50;
+  color: white;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+li {
+  background: #f9f9f9;
+  margin-bottom: 8px;
+  padding: 10px 15px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+li:hover {
+  background: #f1f1f1;
+}
+
+li.done .text {
+  text-decoration: line-through;
+  color: gray;
+}
+
+li.done {
+  background: #e0ffe0;
+}
+
+.delete-btn {
+  background: #ff4d4d;
+  border: none;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.delete-btn:hover {
+  background: #ff1a1a;
+}

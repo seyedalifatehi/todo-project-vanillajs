@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+  <meta charset="UTF-8">
+  <title>لیست کارها</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>📝 لیست کارهای من</h1>
+    
+    <!-- بخش ورودی -->
+    <div class="input-area">
+      <input id="taskInput" type="text" placeholder="یک کار جدید بنویس...">
+      <button id="addBtn">➕ افزودن</button>
+    </div>
+
+    <!-- جستجو -->
+    <div class="search-area">
+      <input id="searchInput" type="text" placeholder="جستجو در کارها...">
+    </div>
+
+    <!-- فیلتر -->
+    <div class="filter-area">
+      <button data-filter="all" class="filter-btn active">همه</button>
+      <button data-filter="done" class="filter-btn">انجام‌شده</button>
+      <button data-filter="not-done" class="filter-btn">انجام‌نشده</button>
+    </div>
+
+    <!-- لیست -->
+    <ul id="taskList"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
